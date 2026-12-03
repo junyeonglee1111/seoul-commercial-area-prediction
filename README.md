@@ -2,7 +2,7 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/junyeonglee1111/seoul-commercial-area-prediction/blob/main/02_main.ipynb)
 
-기계학습실습 기말 개별 프로젝트 (TODO: 학번, 이름)
+기계학습실습 기말 개별 프로젝트 (23012140 이준영)
 
 ## 1. 문제 정의
 
@@ -36,7 +36,7 @@ os.makedirs('results', exist_ok=True)
 
 * 걸리는 시간: CPU 2코어로 제한한 노트북에서 약 6분 소요 (Colab에서는 더 걸릴 수 있음)
 * PC에서 확인한 버전: Python 3.10.20, pandas 2.3.3, scikit-learn 1.7.2, XGBoost 3.2.0, LightGBM 4.7.0, CatBoost 1.2.10
-* Colab에서 마지막으로 실행한 날: 2026년 12월 TODO일
+* Colab에서 마지막으로 실행한 날: 2026년 12월 4일
 
 `FileNotFoundError`가 나면 첫 번째 셀부터 다시 실행해 주세요. `%pwd` 결과가 `/content/seoul-commercial-area-prediction`이어야 합니다.
 
